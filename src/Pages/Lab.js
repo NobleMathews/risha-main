@@ -62,7 +62,6 @@ function Lab() {
                           className="rounded"
                           src={"/images/team/" + member.key + ".jpg"}
                           alt="thumb"
-                          style={{ width: "100%", height: "auto" }}
                           initial={{ opacity: 0 }}
                           animate={{ opacity: 1 }}
                           transition={{ delay: 0.8 }}
@@ -72,7 +71,6 @@ function Lab() {
                           className="rounded"
                           src={"/images/team/b_" + member.key + ".jpg"}
                           alt="thumb"
-                          style={{ width: "100%", height: "auto" }}
                           initial={{ opacity: 0 }}
                           animate={{ opacity: 1 }}
                           transition={{ delay: 0.8 }}
@@ -116,14 +114,14 @@ function Lab() {
 
                       <motion.img
                         className="rounded"
-                        src={"/images/team/" + member.key + ".jpg"} alt="thumb" style={{ width: "100%", height: "auto" }} initial={{ opacity: 0 }}
+                        src={"/images/team/" + member.key + ".jpg"} alt="thumb" initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.8 }}
                         onError={ (e) => e.target.src = '/images/team/default.jpg' }
                       />
                       <motion.img
                         className="rounded"
-                        src={"/images/team/b_" + member.key + ".jpg"} alt="thumb" style={{ width: "100%", height: "auto" }} initial={{ opacity: 0 }}
+                        src={"/images/team/b_" + member.key + ".jpg"} alt="thumb" initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.8 }}
                         onError={ (e) => e.target.src = '/images/team/default.jpg' }
