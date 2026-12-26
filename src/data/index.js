@@ -138,7 +138,7 @@ export const members = [
   {
     pub: 'yes',
     key: 'upendra',
-    value: 2,
+    value: 1,
     email: 'cs25s513@iittp.ac.in',
     title: 'K Upendra',
     desc: 'Hello WOrLD.',
@@ -262,6 +262,7 @@ export const alumini = [
     `
   },
   {
+    pub: 'yes',
     key: 'jaimin',
     value: 4,
     email: 'cs22b051@iittp.ac.in',
@@ -280,8 +281,7 @@ export const alumini = [
     email: 'cs22b018@iittp.ac.in',
     title: 'Aarya Chepuri',
     desc: '',
-    links: ` 
-    `
+   
   },
   {
     pub: 'yes',
@@ -420,6 +420,7 @@ export const alumini = [
     `
   },
   {
+    pub: 'yes',
     key: 'chaitanya',
     value: 2,
     email:'cs18s502@iittp.ac.in',
@@ -428,6 +429,7 @@ export const alumini = [
     links:'' 
   },
   {
+    pub: 'yes',
     key: 'anuraag',
     value: 4,
     email:'cs19b012@iittp.ac.in',
@@ -438,6 +440,7 @@ export const alumini = [
     `
   },
   {
+    pub: 'yes',
     key: 'aashrith',
     value: 4,
     email:'cs19b025@iittp.ac.in',
@@ -448,6 +451,7 @@ export const alumini = [
     `
   },
   {
+    pub: 'yes',
     key: 'jahnavi',
     value: 2,
     email:'cs22s504@iittp.ac.in',
@@ -457,6 +461,7 @@ export const alumini = [
     `
   },
   {
+    pub: 'yes',
     key: 'rajrupa',
     value: 2,
     email:'cs22s504@iittp.ac.in',
@@ -467,6 +472,7 @@ export const alumini = [
     `
   },
     {
+      pub: 'yes',
     key: 'eashan',
     value: 1,
     email:'cs21d002@iittp.ac.in',
@@ -480,6 +486,7 @@ export const alumini = [
     ` 
   },
     {
+      pub: 'yes',
     key: 'akhila',
     value: 1,
     email:'cs19d504@iittp.ac.in',
@@ -495,6 +502,7 @@ export const alumini = [
     ` 
   },
   {
+    pub: 'yes',
     key: 'sureshjain',
     value: 5,
     email:'sureshjain@iittp.ac.in',
@@ -505,6 +513,7 @@ export const alumini = [
      ` 
   },
   {
+    pub: 'yes',
     key: 'akash',
     value: 4,
     email:'tee15b007@iittp.ac.in',
@@ -513,6 +522,7 @@ export const alumini = [
     links:''
   },
   {
+    pub: 'yes',
     key: 'saket',
     value: 4,
     email:'tce15b020@iittp.ac.in',
@@ -521,6 +531,7 @@ export const alumini = [
     links:''
   },
   {
+  
     pub:'yes',
     key: 'dheeraj',
     value: 4,
@@ -633,6 +644,7 @@ export const alumini = [
     links:''
   },
   {
+    pub: 'yes',
     key: 'vaishali',
     value: 4,
     email:'cs16b015@iittp.ac.in',
@@ -641,6 +653,7 @@ export const alumini = [
     links:''  
   },
   {
+    pub: 'yes',
     key: 'nikhil',
     value: 4,
     email:'tee15b014@iittp.ac.in',
@@ -649,6 +662,7 @@ export const alumini = [
     links:''  
   },
   {
+    pub: 'yes',
     key: 'vishal',
     value: 4,
     email:'cs16b033@iittp.ac.in',
@@ -657,6 +671,7 @@ export const alumini = [
     links:''   
   },
   {
+    pub: 'yes',
     key: 'shubham',
     value: 4,
     email:'cs16b026@iittp.ac.in',
@@ -666,6 +681,7 @@ export const alumini = [
      
   },
   {
+    pub: 'yes',
     key: 'saran',
     value: 4,
     email:'cs16b013@iittp.ac.in',
@@ -675,6 +691,7 @@ export const alumini = [
        
   },
   {
+    pub: 'yes',
     key: 'jskreddy',
     value: 4,
     email:'cs16b012@iittp.ac.in',
@@ -683,6 +700,7 @@ export const alumini = [
     llinks:''
   },
   {
+    pub: 'yes',
     key: 'sandeep',
     value: 4,
     email:'cs16b017@iittp.ac.in',
