@@ -64,7 +64,7 @@ export const members = [
   },
   {
     pub: 'yes',
-    key: 'karthik',
+    key: 'karthik1',
     value: 4,
     email: 'cs24b046@iittp.ac.in',
     title: 'Karthik Tamarapalli',
