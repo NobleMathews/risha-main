@@ -148,21 +148,46 @@ function Lab() {
           </div>
           <hr />
           <h5>Alumni</h5>
-          <ul>
-            {
-              Object.entries(_.groupBy(alumini, 'value')).sort((a, b) => a[0].localeCompare(b[0])).map(([key, values]) => {
-                return (
-                  <>
-                    <br/>
-                    <h6 style={{ textAlign: "left", fontWeight: "bold" }} key={key}>{value[key]}s</h6>
-                    {_.sortWith(values, function (a, b) {
-                      if (a.email.match(/\d+/) < b.email.match(/\d+/)) return 1;
-                      else if (a.email.match(/\d+/) == b.email.match(/\d+/)) return 0;
-                      else return -1;
-                      //custom function that returns either -1, 0, or 1 if a is <, ==, or > than b
-                    })
-                      .map((member, i) => (
-                        <li key={i}>
+          {Object.entries(_.groupBy(alumini, 'value'))
+            .sort((a, b) => a[0].localeCompare(b[0]))
+            .map(([key, values]) => (
+              <React.Fragment key={key}>
+                <h6 style={{ textAlign: "left", fontWeight: "bold" }}>{value[key]}s</h6>
+                <div className="img-grid lab-member">
+                  {_.sortWith(values, (a, b) =>
+                    Number((b.email.match(/\d+/) || [0])[0]) -
+                    Number((a.email.match(/\d+/) || [0])[0])
+                  ).map((member) => (
+                    <figure className="figure" key={member.key}>
+                      <Link
+                        to={{
+                          pathname: `/info/${member.key}`,
+                          state: { modal: true }
+                        }}
+                      >
+                        <div className="img-wrap hover-switch">
+                          <motion.img
+                            className="rounded"
+                            src={"/images/team/" + member.key + ".jpg"}
+                            alt={member.title}
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            transition={{ delay: 0.8 }}
+                            onError={(e) => e.target.src = '/images/team/default.jpg'}
+                          />
+                          <motion.img
+                            className="rounded"
+                            src={"/images/team/b_" + member.key + ".jpg"}
+                            alt={member.title}
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            transition={{ delay: 0.8 }}
+                            onError={(e) => e.target.src = '/images/team/default.jpg'}
+                          />
+                        </div>
+                      </Link>
+                      <figcaption className="figure-caption text-center">
+                        <p>
                           <Link
                             to={{
                               pathname: `/info/${member.key}`,
@@ -171,12 +196,19 @@ function Lab() {
                           >
                             {member.title}
                           </Link>
-                          <p style={{ display: "inline" }}>{` (${value[member.value].split(" ")[0]} 20${member.email.match(/\d+/)} ${member.desc})`}</p>
-                        </li>))}
-                  </>)
-              })
-            }
-          </ul>
+                          <br />
+                          {[
+                            value[member.value].split(" ")[0],
+                            member.email.match(/\d+/) && `20${member.email.match(/\d+/)[0]}`,
+                            member.desc
+                          ].filter(Boolean).join(" ")}
+                        </p>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </React.Fragment>
+            ))}
           <hr />
           {/* <h5>Collaborator / Sponsors</h5>
         <div className="card-group">
